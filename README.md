@@ -2,7 +2,7 @@
 
 An interactive, performance-optimized personal portfolio built with **Next.js 16**, **Three.js (React Three Fiber)**, **Tailwind CSS**, **Framer Motion**, and a **Gemini-powered AI Portfolio Copilot**.
 
-> **Live Demo:** *(Add your Vercel URL here once deployed)*
+> **Live Demo:** *https://mayank-portfolio-tau-ten.vercel.app/*
 
 ---
 
@@ -40,5 +40,5 @@ An interactive, performance-optimized personal portfolio built with **Next.js 16
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/akmayank94/portfolio.git](https://github.com/akmayank94/portfolio.git)
+   git clone https://github.com/akmayank94/portfolio.git
    cd portfolio
