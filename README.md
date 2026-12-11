@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mayank — Interactive 3D Data Science & Applied AI Portfolio
 
-## Getting Started
+An interactive, performance-optimized personal portfolio built with **Next.js 16**, **Three.js (React Three Fiber)**, **Tailwind CSS**, **Framer Motion**, and a **Gemini-powered AI Portfolio Copilot**.
 
-First, run the development server:
+> **Live Demo:** *(Add your Vercel URL here once deployed)*
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Key Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **VaultVerse-Inspired Hero & Scroll Parallax:** Matte Obsidian + Warm Gold / Electric Cyan theme with a live 3D glowing Node-Mesh graph, smooth scroll parallax, and a custom 3D smiling avatar with real eye-socket mouse tracking and natural blinking.
+- **Featured Projects Video Slider & Split Case-Study Modal:** Auto-looped, muted demo videos behind a floating frosted-glass title pill, opening into a keyboard-navigable (`←` / `→` / `ESC`) split modal with key performance metrics and live links.
+- **Scroll-Driven 3D Skills Spiral Vortex:** Interactive Three.js curved-card spiral showcasing 9 core technical areas with custom translucent 3D backdrops, vector emblems, and tool inspection popups.
+- **AI Portfolio Copilot (RAG):** Ask natural-language questions about my projects, skills, or background—powered by a secure Next.js API route (`gemini-3.5-flash-lite`) that dynamically formats responses into Markdown tables, bullet lists, or concise summaries.
+- **Studio UX Details:** Smooth scrolling (Lenis), Dark / Light mode toggle, desktop ambient cursor spotlight, `Ctrl + K` Command Palette, and mobile/tablet responsive layouts.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Featured Projects
 
-To learn more about Next.js, take a look at the following resources:
+| Project | Domain | Key Highlights | Live Link |
+| :--- | :--- | :--- | :--- |
+| **Flowgraph NIDS** | Graph Neural Networks · Cybersecurity | 47.5M records, 20,000+ flows/s on CPU, 0.983 PR-AUC @ 1% FPR | [Live Demo](https://flowgraph-nids.vercel.app/) |
+| **DeepGuard** | Computer Vision · Applied AI | 5-branch multi-signal deepfake detector, 0.916 AUC on FaceForensics++ | [Live Demo](https://mynkey-deepguard.hf.space/) |
+| **StaySense AI** | Data Analytics · Power BI | 279K+ listings & 5.37M reviews across 10 cities, 32 DAX measures | [Live Demo](https://mynkey-staysense-airbnb-intelligence.hf.space/) |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Tech Stack
 
-## Deploy on Vercel
+- **Framework:** Next.js 16 (App Router), React, TypeScript
+- **Styling & Motion:** Tailwind CSS, Framer Motion, Lenis Smooth Scroll, Lucide Icons
+- **3D & Graphics:** Three.js, React Three Fiber (`@react-three/fiber`), `@react-three/drei`
+- **AI Copilot:** Google GenAI SDK (`@google/genai`), `react-markdown`, `remark-gfm`
+- **Deployment:** Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Run Locally
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/akmayank94/portfolio.git](https://github.com/akmayank94/portfolio.git)
+   cd portfolio
